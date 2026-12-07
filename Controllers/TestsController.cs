@@ -162,6 +162,14 @@ public class TestsController : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create(Test test)
     {
+        test.Title = test.Title?.Trim() ?? string.Empty;
+
+        if (await TitleExistsAsync(test.Title, test.CategoryId))
+        {
+            ModelState.AddModelError(nameof(Test.Title),
+                "Тест с таким названием уже существует в выбранной категории.");
+        }
+
         if (ModelState.IsValid)
         {
             test.Id = Guid.NewGuid();
@@ -205,13 +213,36 @@ public class TestsController : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Edit(Test test)
     {
+        test.Title = test.Title?.Trim() ?? string.Empty;
+
+        if (await TitleExistsAsync(test.Title, test.CategoryId, test.Id))
+        {
+            ModelState.AddModelError(nameof(Test.Title),
+                "Тест с таким названием уже существует в выбранной категории.");
+        }
+
         if (ModelState.IsValid)
         {
             _context.Update(test);
             await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
         }
+
         ViewBag.Categories = await _context.Categories.ToListAsync();
+
+        var questions = await _context.Questions
+            .Where(q => q.TestId == test.Id)
+            .OrderBy(q => q.Order)
+            .ToListAsync();
+
+        foreach (var q in questions)
+        {
+            q.Answers = await _context.Answers
+                .Where(a => a.QuestionId == q.Id)
+                .ToListAsync();
+        }
+
+        ViewBag.Questions = questions;
         return View(test);
     }
 
@@ -485,6 +516,23 @@ public class TestsController : Controller
 
         await _context.SaveChangesAsync();
         return Ok();
+    }
+
+    // Проверка: есть ли в категории тест с таким же названием
+    // (сравнение без учёта регистра и лишних пробелов по краям)
+    private async Task<bool> TitleExistsAsync(string title, int categoryId, Guid? excludeTestId = null)
+    {
+        var normalized = (title ?? string.Empty).Trim().ToLower();
+
+        var query = _context.Tests
+            .Where(t => t.CategoryId == categoryId && t.Title.ToLower() == normalized);
+
+        if (excludeTestId.HasValue)
+        {
+            query = query.Where(t => t.Id != excludeTestId.Value);
+        }
+
+        return await query.AnyAsync();
     }
 
     private async Task UnsetOtherCorrectAnswers(Guid questionId, Guid? excludeAnswerId)

@@ -28,9 +28,12 @@
                     <input type="hidden" asp-for="Id" />
                     <input type="hidden" asp-for="AuthorId" />
 
+                    <div asp-validation-summary="ModelOnly" class="text-danger small mb-2"></div>
+
                     <div class="mb-3">
                         <label class="form-label small fw-medium">Название</label>
                         <input asp-for="Title" class="form-control" required />
+                        <span asp-validation-for="Title" class="text-danger small"></span>
                     </div>
 
                     <div class="mb-3">
