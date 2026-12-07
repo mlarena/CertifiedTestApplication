@@ -1,0 +1,229 @@
+{
+  "Title": "LPIC-1 — Тема 109: Networking Fundamentals",
+  "Description": "Подготовительный тест по теме 109 экзамена LPIC-1 102-500: IP-протоколы, настройка сети, диагностика, DNS-клиент.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда современного набора iproute2 показывает IP-адреса интерфейсов?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "netstat -i",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ipconfig",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ip addr",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "ifconfig -ip",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда показывает таблицу маршрутизации в iproute2?",
+      "Type": 1,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "netstat -r -ip",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ip gateway",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "route -show",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ip route",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "В каком файле настраивается сопоставление имён хостов и IP-адресов локально?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "/etc/hostname",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/nsswitch.conf",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/resolv.conf",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/hosts",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какой файл указывает DNS-серверы для разрешения имён?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "/etc/dns.conf",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/hosts",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/resolv.conf",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/named.conf",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая утилита выполняет DNS-запросы и показывает записи домена (аналог dig)?",
+      "Type": 2,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "ping -dns",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "host",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "traceroute -n",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "nslookup",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "dig",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда проверяет доступность узла с помощью ICMP-эхо-запросов?",
+      "Type": 1,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "ss",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ping",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "arp",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "traceroute",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какой порт по умолчанию использует протокол SSH?",
+      "Type": 3,
+      "Order": 7,
+      "Answers": [
+        {
+          "Text": "80",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "443",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "23",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "22",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая утилита NetworkManager управляет подключениями из командной строки?",
+      "Type": 1,
+      "Order": 8,
+      "Answers": [
+        {
+          "Text": "ifup",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "netctl",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "nmcli",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "ipmgr",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

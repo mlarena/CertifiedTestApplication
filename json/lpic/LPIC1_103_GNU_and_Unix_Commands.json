@@ -1,0 +1,229 @@
+{
+  "Title": "LPIC-1 — Тема 103: GNU and Unix Commands",
+  "Description": "Подготовительный тест по теме 103 экзамена LPIC-1 101-500: командная строка, фильтры, потоки, процессы, регулярные выражения.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Что выполняет команда history в bash?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "Повторяет последнюю команду",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Показывает запущенные процессы",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Показывает список ранее выполненных команд",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "Очищает историю команд",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда удаляет соседние повторяющиеся строки из отсортированного ввода?",
+      "Type": 1,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "paste",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "uniq",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "tr",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "sort",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая конструкция перенаправляет стандартный поток ошибок (stderr) в тот же файл, что и stdout?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "2>&1",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "1>&2",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "&>2",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": ">2",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какой сигнал по умолчанию отправляет команда kill без указания номера сигнала?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "SIGKILL (9)",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "SIGHUP (1)",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "SIGTERM (15)",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "SIGSTOP (19)",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "В каком диапазоне значений задаётся приоритет планировщика nice?",
+      "Type": 1,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "от -10 до 10",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "от -20 до 19",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "от 0 до 100",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "от 1 до 99",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие команды используются для поиска файлов по имени в реальном времени и по базе данных?",
+      "Type": 2,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "grep",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "locate",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "which",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "updatedb",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "find",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда архивирует каталог dir в сжатый файл archive.tar.gz?",
+      "Type": 1,
+      "Order": 7,
+      "Answers": [
+        {
+          "Text": "tar -xzvf archive.tar.gz dir",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "tar -cjvf archive.tar.gz dir",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "tar -czvf archive.tar.gz dir",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "gzip -r archive.tar.gz dir",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда меняет приоритет уже запущенного процесса с PID 1234 на значение 10?",
+      "Type": 1,
+      "Order": 8,
+      "Answers": [
+        {
+          "Text": "renice -n 10 -p 1234",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "kill -10 1234",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "nice -n 10 1234",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "chrt -p 10 1234",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "Title": "LPIC-1 — Тема 108: Essential System Services",
+  "Description": "Подготовительный тест по теме 108 экзамена LPIC-1 102-500: время, журналирование, MTA, печать.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда показывает и устанавливает системное время и часовой пояс в systemd?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "hwclock --set",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "clockconfig",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "timedatectl",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "date --timezone",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда синхронизирует аппаратные часы с системными?",
+      "Type": 1,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "timedatectl --sync-hw",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "hwclock --hctosys",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "hwclock --systohc",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "date --hwclock",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какой демон отвечает за сбор и запись системных журналов в классических системах?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "logrotate",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "syslog-ng",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "journald",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "rsyslogd",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая утилита просматривает журнал systemd (journal)?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "dmesg -j",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "journalctl",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "rsyslog",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "logread",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда пересобирает базу псевдонимов почты из /etc/aliases?",
+      "Type": 1,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "postmap /etc/aliases",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "aliasdb",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "newaliases",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "mailq --rebuild",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие команды используются для работы с заданиями печати в CUPS?",
+      "Type": 2,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "cupsadd",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "printctl",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "lpr",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "lprm",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "lp",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "lpq",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

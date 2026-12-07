@@ -1,0 +1,197 @@
+{
+  "Title": "LPIC-1 — Тема 110: Security",
+  "Description": "Подготовительный тест по теме 110 экзамена LPIC-1 102-500: администрирование безопасности, защита хоста, шифрование данных.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда показывает прослушиваемые TCP/UDP-порты вместе с процессами (iproute2)?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "ip ports",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "netstat -an",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ifconfig -ports",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ss -tulpn",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая утилита перечисляет открытые файлы и сетевые соединения процессов?",
+      "Type": 1,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "ss -files",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "fuser",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "lsof",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "openfiles",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие права доступа рекомендуется устанавливать на файл /etc/shadow?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "600 (для всех)",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "777",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "640 (root:shadow)",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "644",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда генерирует пару ключей SSH (открытый и закрытый)?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "ssh-copy-id",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "gpg --gen-ssh",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ssh-keygen",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "openssl ssh",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая утилита шифрует и расшифровывает данные с помощью симметричного и асимметричного шифрования в OpenPGP?",
+      "Type": 1,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "aespipe",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "openssl enc-ssh",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ssh-crypt",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "gpg",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда копирует файл на удалённый хост по протоколу SSH?",
+      "Type": 1,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "ftp put файл host",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "scp файл user@host:/путь",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "cp файл ssh://host/путь",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "rsync --http файл host:/путь",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда показывает открытые порты узла с помощью сканера nmap?",
+      "Type": 1,
+      "Order": 7,
+      "Answers": [
+        {
+          "Text": "portmap host",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "nmap host",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "nmap --list host",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "nmap -scan host",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

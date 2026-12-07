@@ -1,0 +1,175 @@
+{
+  "Title": "LPIC-1 — Тема 106: User Interfaces and Desktops",
+  "Description": "Подготовительный тест по теме 106 экзамена LPIC-1 102-500: X11, графические окружения, доступность.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда запускает графическую сессию X11 из текстовой консоли?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "startx",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "xinit-gui",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "display start",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "xserver start",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая переменная окружения указывает клиентам X11, к какому дисплею подключаться?",
+      "Type": 1,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "X11",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "XAUTHORITY",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "DISPLAY",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "SCREEN",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая утилита управляет разрешением и поворотом экрана в X11?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "xset",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "xauth",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "xrandr",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "xhost",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие из перечисленных являются менеджерами дисплея (display manager)?",
+      "Type": 2,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "LightDM",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "Wayland",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "GDM",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "SDDM",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "XWayland",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая программа является экранным диктором (screen reader) для среды GNOME?",
+      "Type": 1,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "Emacspeak",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Orca",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "Xkbset",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Dasher",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда позволяет указать, каким клиентам разрешено подключаться к X-серверу (устаревший механизм)?",
+      "Type": 1,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "xhost",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "xrandr",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "xmodmap",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "xauth",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "Title": "LPIC-1 — Тема 107: Administrative Tasks",
+  "Description": "Подготовительный тест по теме 107 экзамена LPIC-1 102-500: пользователи и группы, планировщики задач, локализация.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда создаёт нового пользователя в Debian/Ubuntu с интерактивной настройкой?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "useradd имя",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "newuser имя",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "adduser имя",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "usermod имя",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "В каком файле хранятся хеши паролей пользователей?",
+      "Type": 1,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "/etc/passwd",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/security/passwd",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/shadow",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/group",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие поля есть в строке /etc/passwd?",
+      "Type": 2,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "GID",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "домашний каталог",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "хеш пароля",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "командная оболочка",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "имя пользователя",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "UID",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда управляет сроками действия пароля пользователя?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "passwd -a",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "expiry",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "chage",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "usermod --age",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие каталоги используются системой cron для задач с расписанием?",
+      "Type": 2,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "/etc/cron.d",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/crontab",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "/var/spool/cron",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/schedule",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/var/cron.daily",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда показывает доступные локали в системе?",
+      "Type": 1,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "locale -show",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "localectl list-x11",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "locale -a",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "locale --all-lists",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

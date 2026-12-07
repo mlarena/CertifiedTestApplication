@@ -1,0 +1,197 @@
+{
+  "Title": "LPIC-1 — Тема 102: Installation and Package Management",
+  "Description": "Подготовительный тест по теме 102 экзамена LPIC-1 101-500: разметка диска, GRUB, библиотеки, dpkg/apt, rpm/yum.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда генерирует итоговый конфигурационный файл GRUB (grub.cfg) на Debian/Ubuntu?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "update-grub",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "grub-setup",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "grub-install",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "grub2-mkconfig",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая утилита показывает разделяемые библиотеки, от которых зависит исполняемый файл?",
+      "Type": 1,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "nm",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ldd",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "ldconfig",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "objdump",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "В каком файле перечислены каталоги для поиска разделяемых библиотек при загрузке?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "/etc/ldconfig.conf",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/ld.so.conf",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/libraries.conf",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/libpath",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда Debian удаляет пакет вместе с его конфигурационными файлами?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "dpkg --remove пакет",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "apt-get purge пакет",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "apt-get remove пакет",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "apt-get clean пакет",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда dpkg показывает список файлов, установленных пакетом?",
+      "Type": 1,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "dpkg -l пакет",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "dpkg -i пакет",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "dpkg -S пакет",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "dpkg -L пакет",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какой командой RPM-системы установить пакет из файла, игнорируя зависимости?",
+      "Type": 1,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "rpm -Uvh --clean пакет.rpm",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "yum --ignore пакет.rpm",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "rpm -e --force пакет.rpm",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "rpm -ivh --nodeps пакет.rpm",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая утилита определяет, запущена ли система внутри виртуальной машины?",
+      "Type": 1,
+      "Order": 7,
+      "Answers": [
+        {
+          "Text": "vmstat -v",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "detectvm",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "virt-check",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "systemd-detect-virt",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "Title": "LPIC-1 — Тема 105: Shells and Shell Scripting",
+  "Description": "Подготовительный тест по теме 105 экзамена LPIC-1 102-500: окружение оболочки, переменные, простые скрипты.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда делает переменную окружения доступной дочерним процессам в bash?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "set ИМЯ",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "export ИМЯ",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "env ИМЯ",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "local ИМЯ",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие файлы bash читает при интерактивном входе (login shell)?",
+      "Type": 2,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "/etc/bashrc.local",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "~/.profile.sh",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "~/.bash_profile",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "~/.bashrc",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/profile",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Что хранит специальная переменная $? в bash?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "Имя текущего пользователя",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Код возврата последней выполненной команды",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "Количество аргументов скрипта",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "PID текущего процесса",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая переменная содержит количество позиционных параметров скрипта?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "$*",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "$#",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "$0",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "$?",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая строка (shebang) в начале скрипта указывает на интерпретатор bash?",
+      "Type": 1,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "%!/bin/bash",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "#!/bin/sh/bash",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "#/bin/bash",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "#!/bin/bash",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда создаёт псевдоним ll для команды 'ls -l' в текущей сессии?",
+      "Type": 1,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "set ll='ls -l'",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "alias 'ls -l' ll",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "link ll='ls -l'",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "alias ll='ls -l'",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Что проверяет конструкция test -f файл (или [ -f файл ])?",
+      "Type": 1,
+      "Order": 7,
+      "Answers": [
+        {
+          "Text": "Что файл является каталогом",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Что файл пустой",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Существование файла и что это обычный файл",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "Что файл исполняемый",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

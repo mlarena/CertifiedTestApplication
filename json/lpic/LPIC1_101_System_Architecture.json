@@ -1,0 +1,234 @@
+{
+  "Title": "LPIC-1 — Тема 101: System Architecture",
+  "Description": "Подготовительный тест по теме 101 экзамена LPIC-1 101-500: оборудование, загрузка, runlevels/targets.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда выводит подробную информацию о процессоре (модель, ядра, частоту)?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "lscpu",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "lspci",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "lshw --cpu-only",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "lsusb",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие команды показывают устройства, подключённые к шинам PCI и USB соответственно?",
+      "Type": 2,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "lsmod",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "lsblk",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "lscpu",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "lspci",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "lsusb",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "В каком файле содержится информация о прерываниях (IRQ), используемых устройствами?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "/proc/cpuinfo",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc/interrupts",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/sys/irq",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/proc/interrupts",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какой параметр ядра добавляют в строку загрузчика GRUB для входа в режим восстановления (rescue)?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "grub.rescue=1",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "systemd.unit=rescue.target",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "boot.mode=rescue",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "init=rescue",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда переключает текущую цель systemd на режим без графики?",
+      "Type": 1,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "systemctl set-default graphical.target",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "systemctl isolate multi-user.target",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "init 6",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "runlevel 5",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Сколько основных (primary) разделов допускает таблица разделов MBR?",
+      "Type": 3,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "2",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "16",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "4",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "8",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие команды позволяют проанализировать время загрузки системы и критический путь юнитов?",
+      "Type": 2,
+      "Order": 7,
+      "Answers": [
+        {
+          "Text": "journalctl --boot",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "systemd-analyze time",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "systemd-analyze critical-chain",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "systemd-analyze repair",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "systemd-analyze blame",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда устанавливает загрузчик GRUB в MBR диска /dev/sda?",
+      "Type": 1,
+      "Order": 8,
+      "Answers": [
+        {
+          "Text": "update-grub /dev/sda",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "grub-install /dev/sda",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "grub-mkconfig /dev/sda",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "install-grub /dev/sda",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}

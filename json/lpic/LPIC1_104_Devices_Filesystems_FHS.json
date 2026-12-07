@@ -1,0 +1,239 @@
+{
+  "Title": "LPIC-1 — Тема 104: Devices, Filesystems, FHS",
+  "Description": "Подготовительный тест по теме 104 экзамена LPIC-1 101-500: разделы, ФС, монтирование, права, ссылки, FHS.",
+  "TimeLimit": 600,
+  "CanReturnToQuestion": true,
+  "Questions": [
+    {
+      "Text": "Какая команда создаёт файловую систему ext4 на разделе /dev/sdb1?",
+      "Type": 1,
+      "Order": 1,
+      "Answers": [
+        {
+          "Text": "format -t ext4 /dev/sdb1",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "mkfs.ext4 /dev/sdb1",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "mkswap /dev/sdb1",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "fdisk.ext4 /dev/sdb1",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какие поля содержит строка файла /etc/fstab?",
+      "Type": 2,
+      "Order": 2,
+      "Answers": [
+        {
+          "Text": "pass (порядок fsck)",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "устройство",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "тип ФС",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "dump",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "точка монтирования",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "опции монтирования",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "UUID",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какой опцией /etc/fstab отключают автоматическое монтирование при загрузке?",
+      "Type": 1,
+      "Order": 3,
+      "Answers": [
+        {
+          "Text": "nodump",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "noauto",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "defaults",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ro",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Что означает установка бита Sticky (например, 1777 на /tmp)?",
+      "Type": 1,
+      "Order": 4,
+      "Answers": [
+        {
+          "Text": "Запрещено чтение каталога",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Файл выполняется с правами владельца",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Группа наследуется всеми новыми файлами",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "Удалять файл может только владелец файла или владелец каталога",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда создаёт символическую (мягкую) ссылку link на файл target?",
+      "Type": 1,
+      "Order": 5,
+      "Answers": [
+        {
+          "Text": "ln -h target link",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "link -s target link",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "ln -s target link",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "ln target link",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какое значение umask даёт новые файлы с правами 644 и каталоги 755?",
+      "Type": 1,
+      "Order": 6,
+      "Answers": [
+        {
+          "Text": "002",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "027",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "077",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "022",
+          "IsCorrect": true,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "Какая команда обновляет базу данных для утилиты locate?",
+      "Type": 1,
+      "Order": 7,
+      "Answers": [
+        {
+          "Text": "locate -u",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "updatedb",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "mlocate --rebuild",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "find --update",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    },
+    {
+      "Text": "В каком каталоге по FHS хранятся переменные данные (логи, спулы, кэш)?",
+      "Type": 1,
+      "Order": 8,
+      "Answers": [
+        {
+          "Text": "/usr",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/var",
+          "IsCorrect": true,
+          "NumericValue": null
+        },
+        {
+          "Text": "/etc",
+          "IsCorrect": false,
+          "NumericValue": null
+        },
+        {
+          "Text": "/opt",
+          "IsCorrect": false,
+          "NumericValue": null
+        }
+      ]
+    }
+  ]
+}
